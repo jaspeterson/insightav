@@ -56,7 +56,7 @@ export default function App() {
             </p>
             <div className="hero-actions">
               <a className="btn btn-primary" href={SURVEY_URL} target="_blank" rel="noopener noreferrer">
-                Take our 5-minute survey
+                Take our 2-minute survey
               </a>
               <a className="btn btn-secondary" href="#product">How it works</a>
             </div>
@@ -115,7 +115,7 @@ export default function App() {
               <h2>Help us build the right thing</h2>
               <p>
                 Do you manage, support, or use AV rooms? Tell us how rooms are configured and
-                maintained at your organization. It takes about five minutes.
+                maintained at your organization. It takes about two minutes.
               </p>
             </div>
             <a className="btn btn-light" href={SURVEY_URL} target="_blank" rel="noopener noreferrer">
