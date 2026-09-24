@@ -1,0 +1,7 @@
+node_modules
+dist
+
+.claude/
+
+av-startup-briefing.md
+
